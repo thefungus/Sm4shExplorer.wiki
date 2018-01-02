@@ -44,6 +44,7 @@ By default, Sm4shExplorer does not ignore any partitions and will load and use a
 Here's how you would ignore all languages but English if you are playing the US game:
 ```
   <PartitionsToIgnore>
+    <string>data(us_fr)</string>
     <string>data(us_sp)</string>
   </PartitionsToIgnore>
 ```
