@@ -1,4 +1,11 @@
 # Sm4shExplorer wiki for changes in 0.07.4
+### Keyboard shortcuts
+- **F5** to refresh treeview
+- **Ctrl+B** to build
+- **Ctrl+Shift+B** to build (no packaging)
+- **Ctrl+R** to Send to SD card/USB the build
+- **Ctrl+D** to Send to SD card/USB the unpackaged build
+
 ### Including files with stage folders to prevent crashes
 It is required that you include all of the externally-patched files of a stage folder that has them in your build if you are modifying that stage. To retrieve these files, simply extract them through Sm4shExplorer, and then add them in as a mod file (they don't need to actually be modified).
 - stage\end\MarioMaker_f
@@ -32,7 +39,7 @@ A new feature of this fork is the option to ignore regional partitions of your c
 
 For example, if you are playing on a European copy of Smash, but you play in English, you could save good time with building by ignoring all of the other languages, like French or German.
 
-To use this feature, you need to add a section to you 'sm4shmod.xml' file called 'PartitionsToIgnore', and list each partition you don't want, as a string.
+By default, Sm4shExplorer does not ignore any partitions and will load and use all of them as normal. To ignore partitions, you need to add a section to your 'sm4shmod.xml' file called 'PartitionsToIgnore', and list each partition you don't want, as a string.
 
 Here's how you would ignore all languages but English if you are playing the US game:
 ```
